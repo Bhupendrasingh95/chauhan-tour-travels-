@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer className="premium-footer">
@@ -23,6 +25,7 @@ export default function Footer() {
           <a href="#cars">Cars Available</a>
           <a href="#booking">Book Now</a>
           <a href="#contact">Contact Us</a>
+          <Link href="/admin">Admin Panel</Link>
         </div>
 
         <div className="footer-services">

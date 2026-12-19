@@ -37,22 +37,22 @@ export const SERVICES: ServiceItem[] = [
   {
     icon: "🚗",
     title: "Car Rental",
-    description: "Local और Outstation के लिए comfortable cars उपलब्ध।",
+    description: "Clean, comfortable cars available for local and outstation trips.",
   },
   {
     icon: "✈️",
     title: "Airport Transfer",
-    description: "Ahmedabad Airport Pickup और Drop की सुविधा।",
+    description: "Reliable 24/7 pickup and drop service for Ahmedabad Airport.",
   },
   {
     icon: "🌴",
     title: "Tour Packages",
-    description: "Gujarat और अन्य destinations के लिए tour packages।",
+    description: "Customized tour packages across Gujarat and top destinations.",
   },
   {
     icon: "🚕",
     title: "Outstation",
-    description: "Gujarat और पूरे India में outstation taxi service।",
+    description: "Safe and affordable outstation taxi service across Gujarat and India.",
   },
 ];
 
@@ -141,22 +141,22 @@ export const WHY_US_ITEMS: WhyUsItem[] = [
   {
     icon: "🚗",
     title: "Comfortable Vehicles",
-    description: "Clean और comfortable cars, Tempo Traveller और buses उपलब्ध।",
+    description: "Well-maintained cars, Tempo Travellers, and buses for every group size.",
   },
   {
     icon: "👨‍✈️",
     title: "Experienced Drivers",
-    description: "Experienced और professional drivers के साथ सुरक्षित यात्रा।",
+    description: "Safe and punctual journeys with experienced, professional drivers.",
   },
   {
     icon: "💰",
     title: "Best Price",
-    description: "आपकी जरूरत के हिसाब से उचित और competitive pricing।",
+    description: "Transparent, competitive pricing tailored to your travel needs.",
   },
   {
     icon: "📞",
     title: "24/7 Support",
-    description: "Booking और travel assistance के लिए आसानी से संपर्क करें।",
+    description: "Quick and easy support for bookings and travel assistance anytime.",
   },
 ];
 

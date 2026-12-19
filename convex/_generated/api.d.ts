@@ -8,7 +8,13 @@
  * @module
  */
 
+import type * as authHelpers from "../authHelpers.js";
 import type * as bookings from "../bookings.js";
+import type * as emails from "../emails.js";
+import type * as files from "../files.js";
+import type * as gallery from "../gallery.js";
+import type * as inquiries from "../inquiries.js";
+import type * as vehicles from "../vehicles.js";
 
 import type {
   ApiFromModules,
@@ -17,7 +23,13 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  authHelpers: typeof authHelpers;
   bookings: typeof bookings;
+  emails: typeof emails;
+  files: typeof files;
+  gallery: typeof gallery;
+  inquiries: typeof inquiries;
+  vehicles: typeof vehicles;
 }>;
 
 /**
